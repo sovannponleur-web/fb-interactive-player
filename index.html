@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Interactive Facebook Video Viewer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f2f5;
+            padding-top: 50px;
+        }
+        .video-container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Interactive Facebook Video Viewer</h2>
+    <div class="video-container">
+        <!-- Load Facebook SDK for JavaScript -->
+        <div id="fb-root"></div>
+        <script async defer crossorigin="anonymous" src="https://facebook.net"></script>
+
+        <!-- Insert your Facebook video URL below -->
+        <div class="fb-video" 
+             data-href="https://facebook.com" 
+             data-width="500" 
+             data-allowfullscreen="true" 
+             data-autoplay="true">
+        </div>
+    </div>
+
+</body>
+</html>
